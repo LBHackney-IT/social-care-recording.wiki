@@ -38,7 +38,7 @@ This functionality builds on what's available in the [core social care frontend]
 
 - out-of-order completion, made possible by the central task list
 - database-backed autosave, so forms in progress can be seen by collaborators
-- "repeater group" fields, named by analogy with [ACF](https://www.advancedcustomfields.com/resources/repeater/), which allow an arbitrary collection of subfields to be repeated
+- "repeater group" fields, named by analogy with [ACF](https://www.advancedcustomfields.com/resources/repeater/), which allow an arbitrary collection of subfields to be repeated, like "key contacts" or "addresses"
 
 ## Building forms from other data sources
 

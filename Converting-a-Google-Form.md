@@ -17,6 +17,8 @@ function getListOfFields() {
 }
 ```
 
+You need to run the function from an account that has edit access to the form you're trying to convert.
+
 The function will loop through every [Item](https://developers.google.com/apps-script/reference/forms/item) on the form and produce a reusable output.
 
 Copy and paste the JSON that gets logged to the console into `/jobs/input.json`.

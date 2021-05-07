@@ -32,7 +32,7 @@ A very simple form might look like:
 }
 ```
 
-Most forms will be based around a task list, but this particular form only has a single step, so the task list will be automatically hidden.
+Most forms will be based around a task list, but this particular form only has a single step, so the task list will be automatically skipped.
 
 This functionality builds on what's available in the [core social care frontend](https://github.com/LBHackney-IT/lbh-social-care-frontend/tree/main/docs/formBuilder), adding things like:
 

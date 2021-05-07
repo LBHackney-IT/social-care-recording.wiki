@@ -44,7 +44,7 @@ This functionality builds on what's available in the [core social care frontend]
 
 The goal is to make it possible for non-developers to edit forms with a headless CMS like Contentful or WordPress. We would use the API of one of these tools to recieve source JSON describing the possible forms and convert it to the needed format.
 
-At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format. It's intended to work with [this Google Sheet](https://docs.google.com/spreadsheets/d/1WC4qbwi1DCDxv4ygKJt_dTbjffmeJLxxz3krjAut8n4/edit#gid=1785280639)
+At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format.
 
 We might also explore ways to convert Google Forms.
 

@@ -6,7 +6,7 @@ A form consists of:
 
 - **steps**, which group fields together into sections that users can complete in any order from a common task list
 - **fields**, must have a question and input type (text, textarea, radio buttons, checkboxes and so on). You can also define custom error messages, hint text, whether the field should show up conditionally and similar
-- **subfields**, which are only relevant for "repeater group" type fields
+- **subfields**, which are only relevant for repeater group fields
 
 You can see all the available customisations in `/config/forms.types.ts`.
 
@@ -38,7 +38,7 @@ This functionality builds on what's available in the [core social care frontend]
 
 - out-of-order completion, made possible by the central task list
 - database-backed autosave, so forms in progress can be seen by collaborators
-- "repeater group" fields, named by analogy with [ACF](https://www.advancedcustomfields.com/resources/repeater/), which allow an arbitrary collection of subfields to be repeated, like "key contacts" or "addresses"
+- repeater group fields, named by analogy with [ACF](https://www.advancedcustomfields.com/resources/repeater/), which allow an arbitrary collection of subfields to be repeated, like "key contacts" or "addresses"
 
 ## Building forms from other data sources
 

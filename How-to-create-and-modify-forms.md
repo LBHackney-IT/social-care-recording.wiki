@@ -50,7 +50,7 @@ We might also explore ways to convert Google Forms.
 
 ## Storing answers
 
-Answers are stored as a block of JSON that corresponds to the form's own structure. It's an array of objects, one per step, where the keys are the unique `id` of the question that was asked, and the value is the answer.
+Answers are stored as a block of JSON that corresponds to the form's own structure. It's an array of objects, one per step, where the keys are the unique `id` of the question, and the value is the answer.
 
 The app is agnostic about what happens to answers after a submission is finished.
 

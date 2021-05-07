@@ -1,0 +1,50 @@
+This app can be thought of as a flexible, generic form builder.
+
+Forms are defined in the data file `/config/forms.ts`.
+
+A form consists of:
+
+- **steps**, which group fields together into sections that users can complete in any order from a common task list
+- **fields**, must have a question and input type (text, textarea, radio buttons, checkboxes and so on). You can also define custom error messages, hint text, whether the field should show up conditionally and similar
+- **subfields**, which are only relevant for "repeater group" type fields
+
+You can see all the available customisations in `/config/forms.types.ts`.
+
+A very simple form might look like:
+
+```js
+{
+  id: "example-form",
+  name: "Example form",
+  steps: [
+    {
+      id: "example-section",
+      name: "Example section",
+      fields: [
+        {
+          id: "example-field",
+          question: "What is your name?",
+          type: "text"
+        }
+      ]
+    }
+  ]
+}
+```
+
+Most forms will be based around a task list, but this particular form only has a single step, so the task list will be automaticlaly hidden.
+
+This functionality builds on what's available in the [core social care frontend](https://github.com/LBHackney-IT/lbh-social-care-frontend/tree/main/docs/formBuilder), adding things like:
+
+- out-of-order completion, made possible by the central task list
+- database-backed autosave, so forms in progress can be seen by collaborators
+- "repeater group" fields, named by analogy with [ACF](https://www.advancedcustomfields.com/resources/repeater/), which allow an arbitrary collection of subfields to be repeated
+
+## Building forms from other data sources
+
+The goal is to make it possible for non-developers to edit forms with a headless CMS like Contentful or WordPress. We would use the API of one of these tools to recieve source JSON describing the possible forms and convert it to the needed format.
+
+At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format.
+
+We might also explore ways to convert a Google Form into the correct form schema.
+

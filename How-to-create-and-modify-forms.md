@@ -36,7 +36,7 @@ Most forms will be based around a task list, but this particular form only has a
 
 This functionality builds on what's available in the [core social care frontend](https://github.com/LBHackney-IT/lbh-social-care-frontend/tree/main/docs/formBuilder), adding things like:
 
-- out-of-order completion, made possible by the central task list
+- completion in any order from a central task list
 - database-backed autosave, so forms in progress can be seen by collaborators
 - repeater group fields, named by analogy with [ACF](https://www.advancedcustomfields.com/resources/repeater/), which allow an arbitrary collection of subfields to be repeated, like "key contacts" or "addresses"
 
@@ -46,5 +46,5 @@ The goal is to make it possible for non-developers to edit forms with a headless
 
 At the moment, we've written [a job](https://github.com/LBHackney-IT/social-care-recording/blob/main/jobs/transform-forms.js) that converts a CSV into the correct form format.
 
-We might also explore ways to convert a Google Form into the correct form schema.
+We might also explore ways to convert Google Forms.
 

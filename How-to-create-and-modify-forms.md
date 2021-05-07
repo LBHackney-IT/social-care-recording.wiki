@@ -54,4 +54,6 @@ The two most interesting components are `<StepForm/>` and `<FlexibleFields/>`.
 
 `<StepForm/>` takes the fields for the step it represents and loops through them, rendering `<FlexibleFields/>` once for each. It also calculates the correct initial values, checking whether there is any existing data, either from an unfinished submission or an initial prefill.
 
+It also generates a [Yup](https://github.com/jquense/yup) validation schema, taking custom error messages and whether fields are required into account.
+
 `<FlexibleFields/>` then checks the `type` value of the field and renders the correct field component to match.

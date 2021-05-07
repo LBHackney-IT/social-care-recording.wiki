@@ -50,7 +50,7 @@ We might also explore ways to convert Google Forms.
 
 ## How forms are rendered
 
-The two most interesting components are `<StepForm/>` and <FlexibleFields/>`.
+The two most interesting components are `<StepForm/>` and `<FlexibleFields/>`.
 
 `<StepForm/>` takes the fields for the step it represents and loops through them, rendering `<FlexibleFields/>` once for each. It also calculates the correct initial values, checking whether there is any existing data, either from an unfinished submission or an initial prefill.
 

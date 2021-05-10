@@ -63,3 +63,5 @@ The two most interesting components are `<StepForm/>` and `<FlexibleFields/>`.
 It also generates a [Yup](https://github.com/jquense/yup) validation schema, taking custom error messages and whether fields are required into account.
 
 `<FlexibleFields/>` then checks the `type` value of the field and renders the correct field component to match.
+
+**IMPORTANT:** Because formik uses dot notation to understand where forms should be nested, it's not a good idea to use dots in your field IDs.

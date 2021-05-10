@@ -25,4 +25,6 @@ Copy and paste the JSON that gets logged to the console into `/jobs/input.json`.
 
 Then, run `npm run transform-google-form` and paste `/jobs/output.json` into the correct spot in `config/forms.ts`.
 
+Double-check that there are no dots in the generated field IDs - these have [special meaning in Formik](https://formik.org/docs/guides/arrays#nested-objects)
+
 Easy peasy!
